@@ -1,0 +1,49 @@
+ID,Title,URL,Evidence note,Reviewed
+G01,GCODE UAT homepage,https://uat.gcode.in/,Direct browser observation; live/coming-soon split and five audiences.,2026-11-28
+G02,GCODE Advisory overview,https://uat.gcode.in/about-advisory,Direct browser observation; sample UI explicitly labelled illustration.,2026-11-28
+G03,GCODE Events overview,https://uat.gcode.in/about-events,Direct browser observation; organiser features are public product claims.,2026-11-28
+G04,GCODE for institutions,https://uat.gcode.in/for-institutions,Direct browser observation; faculty services and campus events.,2026-11-28
+G05,GCODE for experts,https://uat.gcode.in/for-experts,Direct browser observation; 15% platform share and Monday payouts.,2026-11-28
+G06,GCODE signup,https://uat.gcode.in/sign-up,"Direct browser observation; shared-account claim, not a cross-product authentication test.",2026-11-28
+G07,GCODE UAT event listing,https://uat.gcode.in/events,Direct browser observation; no upcoming cards rendered during the snapshot.,2026-11-28
+S01,Unstop: about,https://unstop.com/about/amp,Official product positioning; self-reported scale not independently verified.,2026-11-28
+S02,Unstop: organiser FAQ,https://unstop.com/faq/organizers/General,Official search-index extract; direct fetch showed a cookie/JavaScript gate.,2026-11-28
+S03,Qollabb: projects and mentorship,https://www.qollabb.com/,Official product page.,2026-11-28
+S04,Qollabb: colleges and universities,https://www.qollabb.com/college-university,Official institutional offer.,2026-11-28
+S05,Qollabb: employers,https://www.qollabb.com/company-page,Official employer offer and free-posting entry.,2026-11-28
+S06,Qollabb: cancellation/refund policy,https://www.qollabb.com/refund-policy,References subscriptions and project fees; no complete public rate card established.,2026-11-28
+S07,Riipen: employers,https://www.riipen.com/companies,Official project workflow; free employer account does not establish every programme is free.,2026-11-28
+S08,Riipen: educators,https://www.riipen.com/educators,Official institution-facing solution; commercial price not established.,2026-11-28
+S09,Practera: higher education,https://practera.com/practera-for-educators/,"Official platform-only, shared-delivery and managed models.",2026-11-28
+S10,Practera: company and delivery model,https://practera.com/about-us/,Official licensing and managed-programme description.,2026-11-28
+S11,Topmate: pricing,https://topmate.io/pricing,Official commission and service-feature list.,2026-11-28
+S12,Topmate: full fees,https://topmate.io/fees,"Official creator, payment-rail and buyer charges.",2026-11-28
+S13,MentorCruise: payment and subscription terms,https://help.mentorcruise.com/article/22-cost,Mentor-set monthly pricing and trial conditions.,2026-11-28
+S14,MentorCruise: platform fees,https://help.mentorcruise.com/article/61-what-fees-does-mentorcruise-take,"Markup, effective take-rate, minimums and caps; terms vary.",2026-11-28
+S15,GrowthMentor: live membership page,https://www.growthmentor.com/membership,Displayed $99 monthly or $891 yearly; official pages conflict.,2026-11-28
+S16,GrowthMentor: October pricing announcement,https://www.growthmentor.com/whats-new/one-plan-600-a-year,"Dated 25 October 2026; says $600/year, conflicting with live membership page.",2026-11-28
+S17,Clarity: become an expert,https://clarity.fm/expert,Official 15% share of collected call fees.,2026-11-28
+S18,ADPList: mentor application,https://adplist.org/become-a-mentor,"Describes volunteer, free 1:1 mentoring.",2026-11-28
+S19,ADPList: platform guide,https://adplist.org/guides/best-mentorship-platforms,Official guide also mentions paid sessions; free pathway should not be generalised to all offers.,2026-11-28
+S20,Micromentor: homepage,https://micromentor.org/,Free volunteer business mentoring; no loans/funding supplied.,2026-11-28
+S21,Micromentor: organisation,https://micromentor.org/about-us,Mission and mentoring-as-a-service discussion; no full commercial rate card.,2026-11-28
+S22,Startup India MAARG,https://maarg.startupindia.gov.in/,"Official search-index extract; direct fetch returned 403. Matching, calls, cohorts and feedback described.",2026-11-28
+S23,Internshala: employer posting comparison,https://internshala.com/blog/employer-job-posting-cost-comparison/,Official employer article. Free and premium options described; not a checkout quote.,2026-11-28
+S24,Parker Dewey: FAQ,https://www.parkerdewey.com/faq,"Fixed-fee paid projects, typical ranges, 90% participant share and no conversion fee.",2026-11-28
+S25,Forage: business model,https://www.theforage.com/about,Free student simulations; company partners pay to host programmes.,2026-11-28
+S26,Forage: education offer,https://education.theforage.com/,"Free curriculum integration, curated pages and participation tracking.",2026-11-28
+S27,Flexing It: platform and enterprise offer,https://www.flexingit.com/,"Professional projects, expert calls, teams and contracting support; no commission verified.",2026-11-28
+S28,F6S: ecosystem offering,https://www.f6s.com/,"Free community entry, programmes, funding opportunities, deals and startup recruitment.",2026-11-28
+S29,TiE: charter membership,https://ny.tie.org/charter-membership/,"Chapter-specific mentoring, networks and investor access; not a universal TiE tariff.",2026-11-28
+S30,TiE Phoenix: membership,https://phoenix.tie.org/join-tie/,Chapter example only; annual paid and student categories.,2026-11-28
+S31,Devfolio: organiser guide,https://guide.devfolio.co/docs/guide/set-up-your-first-hackathon-on-devfolio,Company pricing by contact; university and business setup paths.,2026-11-28
+S32,Devfolio: community platform,https://devfolio.co/backend/,Official page says student-run hackathons free; confirm event eligibility.,2026-11-28
+S33,Devpost: organiser FAQ,https://info.devpost.com/faqs-organizers,Public-event service tiers and separate annual per-seat Teams product.,2026-11-28
+S34,Devpost: event creation help,https://help.devpost.com/article/127-how-do-i-create-a-hackathon,Student-only event licence eligibility and commercial-event distinction.,2026-11-28
+S35,HackerEarth: its hackathon offering,https://webflow.hackerearth.com/blog/hackathon-platforms,"Vendor-authored comparison; used only for its own feature statements, not competitor rankings.",2026-11-28
+S36,HackerEarth Recruit: billing,https://help.hackerearth.com/billing,Recruit subscriptions/usage; not a hackathon price quote.,2026-11-28
+S37,Eventbrite: organiser pricing,https://www.eventbrite.com/organizer/pricing/,Free-event policy and paid ticketing model; fees are market-specific.,2026-11-28
+S38,Eventbrite: event-management features,https://www.eventbrite.com/organizer/features/event-management-software//,Public USD fee example; not an India quote.,2026-11-28
+S39,Wellfound: recruiting offer,https://wellfound.com/recruit/overview,"Free job posts, AI sourcing and managed recruiter offerings.",2026-11-28
+S40,AICTE National Internship Portal,https://internship.aicte-india.org/,Government portal; free registration and opportunity discovery.,2026-11-28
+S41,GLG: expert calls,https://www.glginsights.com/expert-calls/,"Expert matching, calls, transcripts and compliance; no public commercial rate established.",2026-11-28

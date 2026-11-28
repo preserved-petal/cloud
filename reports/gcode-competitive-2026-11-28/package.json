@@ -1,0 +1,13 @@
+{
+  "name": "gcode-competitive-landscape-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render the GCODE competitive landscape research report",
+  "scripts": {
+    "build": "python3 build_report.py",
+    "pdf": "node render-report.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
