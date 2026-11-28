@@ -1,5 +1,9 @@
 # GCODE research and analysis
 
+[Open the reports website](https://preserved-petal.github.io/cloud/reports/)
+
+The GitHub Pages landing page opens the HTML report as a webpage and links to the PDF and comparison CSVs.
+
 ## Competitive landscape and business-model assessment
 
 Research date: **28 November 2026** · **37 pages** · **24 platforms** · **48 primary-source pages**
