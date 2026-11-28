@@ -281,10 +281,10 @@ cover='''<div class="cover"><p class="eyebrow">GCODE · BUSINESS & PRODUCT STRAT
 html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GCODE competitive landscape and business-model assessment</title><style>'+style+'</style></head><body>'+cover+'<nav class="contents"><h2>Contents</h2>'+toc+'</nav>'+''.join(f'<section class="section" id="{key}"><h2>{E(title)}</h2>{content}</section>' for key,title,content in sections)+'</body></html>'
 (ROOT/'gcode-competitive-landscape.html').write_text(html)
 with (ROOT/'competitor-comparison.csv').open('w',newline='') as f:
-    w=csv.writer(f);w.writerow(['Platform','Category','Market','Closest overlap','Advice','Events','Real projects','Jobs/internships','Institution tools','Founder ecosystem','Published offer/model','Implication for GCODE (analysis)','Boundary','Sources'])
+    w=csv.writer(f, lineterminator="\n");w.writerow(['Platform','Category','Market','Closest overlap','Advice','Events','Real projects','Jobs/internships','Institution tools','Founder ecosystem','Published offer/model','Implication for GCODE (analysis)','Boundary','Sources'])
     for x in PROFILES:w.writerow([x['name'],x['group'],x['market'],x['fit']]+[legend[c] for c in x['codes']]+[x['facts'],x['lesson'],x['boundary'],'; '.join(source_map[i][2] for i in x['refs'])])
 with (ROOT/'source-register.csv').open('w',newline='') as f:
-    w=csv.writer(f);w.writerow(['ID','Title','URL','Evidence note','Reviewed']);w.writerows([list(s)+['2026-11-28'] for s in SOURCES])
+    w=csv.writer(f, lineterminator="\n");w.writerow(['ID','Title','URL','Evidence note','Reviewed']);w.writerows([list(s)+['2026-11-28'] for s in SOURCES])
 used=set(re.findall(r'\[(G\d+|S\d+)\]',html));assert used <= set(source_map)
 words=len(re.findall(r'\b\w+\b',re.sub('<[^>]+>',' ',html)))
 (ROOT/'report-metadata.json').write_text(json.dumps({'date':'2026-11-28','platforms':len(PROFILES),'sources':len(SOURCES),'sections':len(sections),'wordCountApprox':words,'economicScenarios':econ},indent=2))
